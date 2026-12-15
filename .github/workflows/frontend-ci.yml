@@ -20,3 +20,5 @@ jobs:
         env:
           HUSKY: '0'
       - run: npm run build
+        env:
+          VITE_APP_BASE_URL: http://127.0.0.1:3001/api
